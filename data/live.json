@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-02T16:58Z",
+  "updated_utc": "2026-12-03T21:06Z",
   "quotes": {
     "nifty": {
       "label": "Nifty 50",
@@ -20,58 +20,58 @@
     "spx": {
       "label": "S&P 500",
       "symbol": "^GSPC",
-      "last": 7406.13,
-      "chg_pct": 0.03,
-      "wk_pct": 2.85,
-      "date": "2026-12-02"
+      "last": 7405.98,
+      "chg_pct": 0.06,
+      "wk_pct": 3.11,
+      "date": "2026-12-03"
     },
     "nasdaq": {
       "label": "Nasdaq",
       "symbol": "^IXIC",
-      "last": 24664.8,
-      "chg_pct": -0.55,
-      "wk_pct": 3.92,
-      "date": "2026-12-02"
+      "last": 24773.02,
+      "chg_pct": 0.34,
+      "wk_pct": 5.03,
+      "date": "2026-12-03"
     },
     "dow": {
       "label": "Dow Jones",
       "symbol": "^DJI",
-      "last": 51321.06,
-      "chg_pct": 0.76,
-      "wk_pct": 2.6,
-      "date": "2026-12-02"
+      "last": 51156.87,
+      "chg_pct": -0.2,
+      "wk_pct": 1.94,
+      "date": "2026-12-03"
     },
     "brent": {
       "label": "Brent crude",
       "symbol": "BZ=F",
-      "last": 92.44,
-      "chg_pct": -2.48,
-      "wk_pct": 1.14,
-      "date": "2026-12-02"
+      "last": 90.04,
+      "chg_pct": -5.55,
+      "wk_pct": -4.83,
+      "date": "2026-12-03"
     },
     "wti": {
       "label": "WTI crude",
       "symbol": "CL=F",
-      "last": 86.74,
-      "chg_pct": 0.38,
-      "wk_pct": 5.72,
-      "date": "2026-12-02"
+      "last": 84.2,
+      "chg_pct": -3.21,
+      "wk_pct": 0.62,
+      "date": "2026-12-03"
     },
     "us10y": {
       "label": "US 10-yr yield",
       "symbol": "^TNX",
       "last": 5.08,
-      "chg_pct": 0.44,
-      "wk_pct": 3.51,
-      "date": "2026-12-02"
+      "chg_pct": -0.0,
+      "wk_pct": 4.7,
+      "date": "2026-12-03"
     },
     "sox": {
       "label": "SOX semis",
       "symbol": "^SOX",
-      "last": 9641.32,
-      "chg_pct": -2.45,
-      "wk_pct": 9.16,
-      "date": "2026-12-02"
+      "last": 10002.29,
+      "chg_pct": 3.9,
+      "wk_pct": 13.99,
+      "date": "2026-12-03"
     }
   }
 }
