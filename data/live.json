@@ -1,77 +1,77 @@
 {
-  "updated_utc": "2026-12-17T01:52Z",
+  "updated_utc": "2026-12-18T00:53Z",
   "quotes": {
     "nifty": {
       "label": "Nifty 50",
       "symbol": "^NSEI",
-      "last": 25900.6,
-      "chg_pct": -0.12,
-      "wk_pct": -0.13,
-      "date": "2026-12-15"
+      "last": 25666.7,
+      "chg_pct": -0.9,
+      "wk_pct": -1.14,
+      "date": "2026-12-16"
     },
     "sensex": {
       "label": "Sensex",
       "symbol": "^BSESN",
-      "last": 84459.91,
-      "chg_pct": -0.17,
-      "wk_pct": 0.06,
-      "date": "2026-12-15"
+      "last": 83537.32,
+      "chg_pct": -1.09,
+      "wk_pct": -1.15,
+      "date": "2026-12-16"
     },
     "spx": {
       "label": "S&P 500",
       "symbol": "^GSPC",
-      "last": 6974.08,
-      "chg_pct": 1.17,
-      "wk_pct": -3.91,
-      "date": "2026-12-16"
+      "last": 7196.6,
+      "chg_pct": 3.19,
+      "wk_pct": 2.13,
+      "date": "2026-12-17"
     },
     "nasdaq": {
       "label": "Nasdaq",
       "symbol": "^IXIC",
-      "last": 23448.5,
-      "chg_pct": 1.48,
-      "wk_pct": -2.56,
-      "date": "2026-12-16"
+      "last": 24420.18,
+      "chg_pct": 4.14,
+      "wk_pct": 4.65,
+      "date": "2026-12-17"
     },
     "dow": {
       "label": "Dow Jones",
       "symbol": "^DJI",
-      "last": 47916.42,
-      "chg_pct": 0.43,
-      "wk_pct": -5.56,
-      "date": "2026-12-16"
+      "last": 48973.79,
+      "chg_pct": 2.21,
+      "wk_pct": -0.36,
+      "date": "2026-12-17"
     },
     "brent": {
       "label": "Brent crude",
       "symbol": "BZ=F",
-      "last": 85.35,
-      "chg_pct": 2.62,
-      "wk_pct": -4.85,
-      "date": "2026-12-16"
+      "last": 87.36,
+      "chg_pct": 1.37,
+      "wk_pct": -3.13,
+      "date": "2026-12-17"
     },
     "wti": {
       "label": "WTI crude",
       "symbol": "CL=F",
-      "last": 79.18,
-      "chg_pct": 4.07,
-      "wk_pct": -3.45,
-      "date": "2026-12-16"
+      "last": 80.58,
+      "chg_pct": 2.86,
+      "wk_pct": -1.62,
+      "date": "2026-12-17"
     },
     "us10y": {
       "label": "US 10-yr yield",
       "symbol": "^TNX",
-      "last": 4.89,
-      "chg_pct": 1.16,
-      "wk_pct": -0.85,
-      "date": "2026-12-16"
+      "last": 4.97,
+      "chg_pct": 1.55,
+      "wk_pct": 0.85,
+      "date": "2026-12-17"
     },
     "sox": {
       "label": "SOX semis",
       "symbol": "^SOX",
-      "last": 9369.93,
-      "chg_pct": 5.99,
-      "wk_pct": 1.54,
-      "date": "2026-12-16"
+      "last": 10180.03,
+      "chg_pct": 8.65,
+      "wk_pct": 15.75,
+      "date": "2026-12-17"
     }
   }
 }
