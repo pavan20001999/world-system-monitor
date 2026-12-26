@@ -1,21 +1,21 @@
 {
-  "updated_utc": "2026-12-25T01:33Z",
+  "updated_utc": "2026-12-26T01:29Z",
   "quotes": {
     "nifty": {
       "label": "Nifty 50",
       "symbol": "^NSEI",
-      "last": 25526.0,
-      "chg_pct": 0.24,
-      "wk_pct": -0.55,
-      "date": "2026-12-23"
+      "last": 25280.4,
+      "chg_pct": -0.96,
+      "wk_pct": -1.48,
+      "date": "2026-12-24"
     },
     "sensex": {
       "label": "Sensex",
       "symbol": "^BSESN",
-      "last": 82965.33,
-      "chg_pct": 0.16,
-      "wk_pct": -0.68,
-      "date": "2026-12-23"
+      "last": 82179.2,
+      "chg_pct": -0.95,
+      "wk_pct": -1.68,
+      "date": "2026-12-24"
     },
     "spx": {
       "label": "S&P 500",
@@ -44,9 +44,9 @@
     "brent": {
       "label": "Brent crude",
       "symbol": "BZ=F",
-      "last": 88.22,
-      "chg_pct": -2.68,
-      "wk_pct": -1.61,
+      "last": 90.8,
+      "chg_pct": 0.17,
+      "wk_pct": 1.27,
       "date": "2026-12-24"
     },
     "wti": {
